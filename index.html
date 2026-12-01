@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sohaib Kaidali — robotics and reinforcement learning</title>
-<meta name="description" content="Computer engineering student at McGill and research assistant at Mila. I work on whole-body control for the Unitree H2 humanoid, perception and simulation for an underwater robot, and a benchmark of learned vs model-based car control on ice.">
+<meta name="description" content="Computer engineering student at McGill and undergraduate researcher at Mila. I work on whole-body control for the Unitree H2 humanoid, lead perception and simulation for an underwater robot, and a benchmark of learned vs model-based car control on ice.">
 <meta name="author" content="Sohaib Kaidali">
 <link rel="canonical" href="https://kaidalisohaib.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sohaib Kaidali — robotics and reinforcement learning">
-<meta property="og:description" content="Computer engineering student at McGill and research assistant at Mila. I work on whole-body control for the Unitree H2 humanoid, perception and simulation for an underwater robot, and a benchmark of learned vs model-based car control on ice.">
+<meta property="og:description" content="Computer engineering student at McGill and undergraduate researcher at Mila. I work on whole-body control for the Unitree H2 humanoid, lead perception and simulation for an underwater robot, and a benchmark of learned vs model-based car control on ice.">
 <meta property="og:url" content="https://kaidalisohaib.github.io/">
 <meta property="og:image" content="https://kaidalisohaib.github.io/assets/media/h2-walk-side.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,7 +37,7 @@
   <div>
     <p class="label">Robotics · reinforcement learning · perception</p>
     <h1>I teach robots to balance, walk and see.</h1>
-    <p class="lede">I'm a computer engineering student at McGill and a research assistant at Mila and the McGill Mobile Robotics Lab, where I train a Unitree H2 humanoid to balance a free pole on its palm while it walks. I also write the perception and simulation software for McGill Robotics' underwater vehicle.</p>
+    <p class="lede">I'm a computer engineering student at McGill and an undergraduate researcher at Mila and the McGill Mobile Robotics Lab, where I train a Unitree H2 humanoid to balance a free pole on its palm while it walks. I also lead perception and simulation for McGill Robotics' underwater vehicle.</p>
     <div class="cta">
       <a class="btn primary" href="#work">See the work</a>
       <a class="btn" href="/assets/documents/Sohaib_Kaidali_CV_2026.pdf">CV (PDF)</a>
@@ -226,12 +226,25 @@
   <div class="xp rv">
     <p class="when">May 2026 – now<br>Montreal</p>
     <div>
-      <h3>Research assistant, humanoid robotics and reinforcement learning</h3>
-      <p class="org">Mila (Quebec AI Institute) and the McGill Mobile Robotics Lab</p>
+      <h3>Undergraduate researcher, Mila (Quebec AI Institute)</h3>
+      <p class="org">Humanoid robotics and reinforcement learning, McGill Mobile Robotics Lab</p>
       <ul>
-        <li>Built a 31-joint whole-body controller that lets the Unitree H2 balance a free pole on its palm while walking, using only its head camera. <a href="/work/h2-pole.html">Case study</a></li>
+        <li>Built a 31-joint whole-body controller that lets the Unitree H2 balance a free 1.5 m pole on its palm while walking, using only its head camera: 99.0% success walking and 98.8% standing over 1,024 episodes. <a href="/work/h2-pole.html">Case study</a></li>
         <li>Trained a pole-state estimator with imitation learning (DAgger) that beats the Kalman filter by about 30%, and caught a data leak that had made it look twice as good.</li>
-        <li>Co-trained one walking policy across five robots and added the H2 to it. <a href="/work/one-policy-five-robots.html">Case study</a></li>
+        <li>Reached 30/30 walking trials through the robot's DDS interface in MuJoCo by training only on realistic sensing (camera delay, dropped frames, noise) and fixing a velocity-estimator bug.</li>
+        <li>Co-trained one walking policy across five robots and added the H2 to it; setting actuator gains from motor dynamics cut gait asymmetry from 17.5% to 4.0%. <a href="/work/one-policy-five-robots.html">Case study</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="xp rv">
+    <p class="when">Sept 2025 – now<br>Montreal</p>
+    <div>
+      <h3>Software lead, perception and simulation</h3>
+      <p class="org">McGill Robotics, autonomous underwater vehicle team</p>
+      <ul>
+        <li>Led perception and simulation for the team that placed 6th overall at RoboSub. Rebuilt the Unity digital-twin simulator and the synthetic-data pipeline; the detector trained on it reached 0.83 mAP50 on real pool images. <a href="/work/underwater-robot.html">Case study</a></li>
+        <li>Wrote the real-time 3D perception pipeline in C++ and ROS 2: TensorRT object detection, Kalman tracking and Hungarian matching keep a 30 Hz map of objects on the Jetson AGX Orin.</li>
+        <li>Built 6-DOF state estimation and the quaternion/PID controllers, and traced a failed hydrodynamic model fit to closed-loop data.</li>
       </ul>
     </div>
   </div>
@@ -248,22 +261,22 @@
     </div>
   </div>
   <div class="xp rv">
-    <p class="when">Sept 2025 – now<br>Montreal</p>
-    <div>
-      <h3>Software engineer, autonomy and perception</h3>
-      <p class="org">McGill Robotics, autonomous underwater vehicle team</p>
-      <ul>
-        <li>Rebuilt the Unity simulator and the synthetic-data pipeline; wrote the real-time 3D perception pipeline in C++ and ROS 2. <a href="/work/underwater-robot.html">Case study</a></li>
-        <li>Worked on 6-DOF state estimation and the quaternion/PID controllers. The team placed 6th overall at RoboSub.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="xp rv">
     <p class="when">Jan 2020 – Dec 2022<br>Montreal</p>
     <div>
       <h3>Team captain and software lead</h3>
       <p class="org">FIRST Robotics Competition, Team 3986</p>
       <ul><li>Led the team to a regional championship. Wrote the vision pipeline and velocity controllers, which improved tracking precision by 20%.</li></ul>
+    </div>
+  </div>
+  <div class="xp rv">
+    <p class="when">2022 – now</p>
+    <div>
+      <h3>Open source</h3>
+      <p class="org">McGill Robotics AUV, ivadomed, Hetero-IsaacLab, ROS-TCP-Endpoint, MuJoCo Menagerie, unitree_mujoco</p>
+      <ul>
+        <li>23 merged pull requests across the McGill Robotics AUV stack (ROS 2, Docker, CI/CD), <a href="https://github.com/ivadomed/ivadomed">ivadomed</a>, <a href="https://github.com/modanesh/Hetero-IsaacLab">Hetero-IsaacLab</a> and ROS-TCP-Endpoint.</li>
+        <li>Wrote scripts that check MuJoCo robot models against the manufacturer's URDFs (mass, inertia, joint limits, kinematics). They found the Unitree H1 in MuJoCo Menagerie missing 7.9 kg and the H2 wrist joints in unitree_mujoco 41 mm off; I submitted fixes to both (<a href="https://github.com/google-deepmind/mujoco_menagerie/pull/378">Menagerie</a>, <a href="https://github.com/unitreerobotics/unitree_mujoco/pull/136">unitree_mujoco</a>).</li>
+      </ul>
     </div>
   </div>
 </div></section>
@@ -275,14 +288,14 @@
       <p>I've been building robots since I was a kid with a knock-off Mindstorms set, spending hours deciding where the motors should go. In high school I led the software for a competition robot. At McGill I joined the underwater-robot team, and then a research lab that had a humanoid.</p>
       <p>What I like most is the part between a controller that works in simulation and one that works on a machine. Most of my time goes into finding out why something that looks fine isn't: a sensor model that was too kind, a test that leaked the answer, a filter that trusted its camera too much.</p>
       <p>I try to report numbers the way I'd want to read them: with the number of trials, on data the model hasn't seen, and with the failures left in.</p>
-      <p>B.Eng. in Computer Engineering, McGill University, expected May 2028. I speak English, French and Arabic.</p>
+      <p>B.Eng. in Computer Engineering, McGill University, expected May 2028. Relevant coursework: machine learning, reinforcement learning, algorithms and data structures, operating systems, digital logic. I speak English, French and Arabic.</p>
     </div>
     <div>
       <p class="label">Tools I use</p>
       <dl class="skills">
-        <dt>Robot learning and control</dt><dd>Isaac Lab / Isaac Sim, MuJoCo, PyTorch, PPO (RSL-RL), imitation learning (DAgger), LQR, MPPI / MPC, Kalman filtering, domain randomization</dd>
-        <dt>Robotics software</dt><dd>C++, Python, ROS 2, TensorRT, ONNX, CUDA, NVIDIA Warp, OpenCV, Unity</dd>
-        <dt>Systems</dt><dd>Rust, C, TypeScript, FreeRTOS, Docker, Linux, CI/CD (GitHub Actions)</dd>
+        <dt>Robot learning and control</dt><dd>Isaac Lab / Isaac Sim, MuJoCo, PyTorch, reinforcement learning (PPO, RSL-RL), imitation learning (DAgger, AMP), model predictive control (MPC, MPPI), LQR, motion and path planning, Kalman filtering, sim-to-real</dd>
+        <dt>Robotics software</dt><dd>C++, Python, ROS 2, TensorRT, ONNX, CUDA, NVIDIA Warp, OpenCV, Unity (C#), MATLAB/Simulink</dd>
+        <dt>Systems</dt><dd>Rust, C, TypeScript, Java, SQL, embedded systems (ESP32, FreeRTOS), AWS, Kubernetes, Docker, Linux, CI/CD (GitHub Actions)</dd>
       </dl>
       <p class="label" style="margin-top:28px">Awards</p>
       <ul class="awards">
